@@ -1,0 +1,8 @@
+{
+  "name": "Remix SubPulse — Bass Booster for YT Music \u0026 iOS",
+  "description": "Installable iOS web app and Web Audio sub-bass booster, 6-band EQ, frequency sweep lab, and YouTube Music iOS companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
